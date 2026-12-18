@@ -1,0 +1,221 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+        <title>
+            flores para o meu amor
+        </title>
+        <link rel="stylesheet" href="presente.css">
+        <script src="presente.js" defer></script>
+    </head>
+    <body>
+        <main>
+            <!--capa do presente-->
+            <section class="intro">
+                <div class="intro-content">
+                <h1>Flores para você</h1>
+                <p>
+                    um pequeno presente para o meu amor
+                </p>
+                <audio id="musica"  loop>
+    <source src="musica.mp3" type="audio/mpeg">
+</audio>
+<button class="music-button" onclick="
+    const musica = document.getElementById('musica');
+
+    if (musica.paused) {
+        musica.play();
+    } else {
+        musica.pause();
+    }
+">
+    musga?❤️
+</button>
+                <div class="flowers-decoration">
+                        <img
+                        class="lily-decoration"
+                        src="lirio-do-vale.png"
+                        alt="lirios do lirio-do-vale">
+                        
+                        <img
+                        class="lotus-decoration"
+                        src="lotus.png"
+                        alt="flor de lótus">
+                        
+                    </div>
+                </div>
+            </section>
+
+          <!-- seção do buquê -->
+<section class="bouquet-section" id="bouquet">
+  <h2>Um buquê para o meu amor 💗</h2>
+  <p>amor, escolha uma flor💗</p>
+
+  <div class="bouquet">
+
+    <button class="flower flower-one"
+      data-message="eu te amo mt❤️mt❤️mt❤️mt❤️mt❤️mt❤️mt❤️mt❤️mt❤️mt❤️"
+      aria-label="Primeiro ramo">
+      <span class="stem"></span>
+      <span class="leaf leaf-one"></span>
+      <span class="leaf leaf-two"></span>
+      <span class="bell bell-one"></span>
+      <span class="bell bell-two"></span>
+      <span class="bell bell-three"></span>
+      <span class="bell bell-four"></span>
+    </button>
+
+    <button class="flower flower-two"
+      data-message="você é meu lar❤️❤️❤️minha paz❤️❤️❤️"
+      aria-label="Segundo ramo">
+      <span class="stem"></span>
+      <span class="leaf leaf-one"></span>
+      <span class="leaf leaf-two"></span>
+      <span class="bell bell-one"></span>
+      <span class="bell bell-two"></span>
+      <span class="bell bell-three"></span>
+      <span class="bell bell-four"></span>
+    </button>
+
+    <button class="flower flower-three"
+      data-message="você é a pessoa mais incrivel desse mundo❤️❤️❤️❤️"
+      aria-label="Terceiro ramo">
+      <span class="stem"></span>
+      <span class="leaf leaf-one"></span>
+      <span class="leaf leaf-two"></span>
+      <span class="bell bell-one"></span>
+      <span class="bell bell-two"></span>
+      <span class="bell bell-three"></span>
+      <span class="bell bell-four"></span>
+    </button>
+
+    <button class="flower flower-four"
+      data-message="mensagem da quarta flor❤️"
+      aria-label="Quarto ramo">
+      <span class="stem"></span>
+      <span class="leaf leaf-one"></span>
+      <span class="leaf leaf-two"></span>
+      <span class="bell bell-one"></span>
+      <span class="bell bell-two"></span>
+      <span class="bell bell-three"></span>
+      <span class="bell bell-four"></span>
+    </button>
+
+    <button class="flower flower-five"
+      data-message="mensagem da quinta flor❤️"
+      aria-label="Quinto ramo">
+      <span class="stem"></span>
+      <span class="leaf leaf-one"></span>
+      <span class="leaf leaf-two"></span>
+      <span class="bell bell-one"></span>
+      <span class="bell bell-two"></span>
+      <span class="bell bell-three"></span>
+      <span class="bell bell-four"></span>
+    </button>
+
+    <div class="bouquet-ribbon">
+      <span class="ribbon-loop ribbon-left"></span>
+      <span class="ribbon-loop ribbon-right"></span>
+      <span class="ribbon-knot"></span>
+      <span class="ribbon-tail ribbon-tail-left"></span>
+      <span class="ribbon-tail ribbon-tail-right"></span>
+    </div>
+
+  </div>
+
+  <div class="flower-message" id="flower-message" hidden>
+    <div class="message-card">
+      <button class="close-message" id="close-message"
+        aria-label="Fechar">×</button>
+      <p id="message-text"></p>
+      <span>❤️❤️❤️❤️❤️❤️❤️❤️</span>
+    </div>
+  </div>
+</section>
+            
+         <!-- LIVRO -->
+<section class="book-section" id="book">
+  <h2>um livro para vc❤️❤️</h2>
+
+  <div class="book" id="book-container">
+
+    <!-- PÁGINAS -->
+    <div class="book-spread" id="book-spread">
+
+      <div class="book-page left-page">
+        <h3 id="left-page-title"></h3>
+        <p id="left-page-text"></p>
+      </div>
+
+      <div class="book-page right-page">
+        <h3 id="right-page-title"></h3>
+        <p id="right-page-text"></p>
+
+        <div class="book-navigation">
+  <button id="previous-page" type="button">← Anterior</button>
+
+  <button id="close-book" type="button">Fechar livro ×</button>
+
+  <button id="next-page" type="button">Próxima →</button>
+</div>
+      </div>
+
+      <!-- FOLHA ANIMADA -->
+      <div class="page-turn" id="page-turn">
+
+        <div class="page-face page-front">
+          <h3 id="turn-front-title"></h3>
+          <p id="turn-front-text"></p>
+        </div>
+
+        <div class="page-face page-back">
+          <h3 id="turn-back-title"></h3>
+          <p id="turn-back-text"></p>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- CAPA -->
+    <div class="book-cover" id="book-cover">
+
+      <div class="cover-front">
+        <span class="cover-decoration">♥</span>
+        <h3>Para o meu amor</h3>
+        <p>Uma história escrita com carinho</p>
+        <span class="cover-decoration">✦</span>
+      </div>
+
+      <div class="cover-inside">
+        <span>❤️</span>
+        <p>Feito com amor, para você.</p>
+      </div>
+
+    </div>
+
+  </div>
+
+  </div>
+</section>
+            <!-- SURPRESA FINAL -->
+<section class="final-section" id="final">
+    <div class="final-card">
+      <img src="estrelas.png" class="stars stars-top-left" alt="">
+<img src="estrelas.png" class="stars stars-bottom-right" alt="">
+<img src="gatolaranja.png" class="cat cat-orange" alt="">
+<img src="gatopreto.png" class="cat cat-black" alt="">
+        <h2>mais um textinho❤️</h2>
+
+        <p>Oi meu amor❤️❤️eu só quero reforçar mais um pouquinho que eu te amo muito❤️❤️❤️❤️❤️❤️Nunca se esqueça do quanto você é especial pra mim❤️❤️❤️❤️❤️❤️ Eu te amo mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗 minha esposa💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗Cada dia que passa eu te conheço cada vez mais e me apaixono mais ainda por você❤️❤️❤️❤️❤️❤️❤️ Estou ansioso para estarmos juntos o tempo todo e passar cada dia juntos❤️❤️ comemorar juntos❤️❤️ rir juntos❤️❤️chorar juntos❤️❤️❤️estar juntos em todos os momentos das nossas vidas❤️❤️❤️ Estou torcendo muito para que eu consiga aquela vaga em home office🫠❤️ Sei que não vai ser o fim do mundo se eu não conseguir dessa vez, mas já ajudaria muito. Meu amor❤️❤️❤️❤️eu sou o homem mais feliz do mundo por ter você ao meu lado❤️❤️❤️❤️❤️❤️❤️❤️❤️ Você é minha paz❤️❤️ meu lar❤️❤️ minha esposa❤️❤️ nunca vou conseguir achar palavras para descrever tudo que eu sinto por você❤️❤️❤️ Peço perdão por só conseguir reforçar sempre e não conseguir escrever algo tão impactante quanto deveria ser❤️❤️❤️ Sempre quero escrever um texto incrível para você❤️❤️❤️ um texto que consiga te fazer sentir tudo que eu sinto❤️❤️❤️ mas nunca consigo😔❤️ não entenda errado. Eu gosto dos meus textos❤️❤️ mas só eles nunca serão o suficiente para demonstrar tudo, entende❤️? Meu coração está transbordando de felicidade enquanto escrevo isso para você❤️❤️❤️quero você ao meu lado sempre❤️❤️❤️ estou ansioso para que esse dia chegue logo❤️❤️❤️❤️ quero te fazer feliz❤️❤️❤️❤️ Sei que já faço❤️❤️❤️ mas eu quero te fazer cada vez mais feliz a cada dia que passa❤️❤️❤️❤️❤️Quero passar o resto da minha vida ao seu lado❤️❤️❤️❤️❤️ estar juntos em todos os momentos de nossas vidas e poder lembrar de tudo com muito amor quando estivermos velhos❤️❤️❤️❤️❤️❤️ Por isso quero fazer algo marcante no pedido de namoro e futuramente o pedido de casamento❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️❤️ Sei que vamos ter muitas coisas incríveis para lembrar❤️❤️❤️❤️ mas esses 2 pedidos tem que ser mais incrível ainda❤️❤️❤️❤️❤️❤️ Meu amor, mais uma vez eu te desejo um feliz Natal e espero que você goste do nosso primeiro Natal juntos❤️❤️ ansioso pelo dia que vamos decorar a casa toda juntos❤️❤️❤️ Mua mua mua 
+Obs: eu te amo mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗mt💗 minha esposa 💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗
+
+De: o amor da sua vida 💗💗💗💗💗💗
+Para: o amor da minha vida 💗💗💗💗💗💗</p>
+<img src="nozes.png" class="cat cat-bottom" alt="">
+    </div>
+</section>
+<!-- MÚSICA DO PRESENTE -->
+<audio id="background-music" loop>
+    <source src="musica.mp3" type="audio/mpeg">
+</audio>
