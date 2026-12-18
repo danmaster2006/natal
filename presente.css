@@ -1,31 +1,25 @@
-/* CONFIGURAÇÕES GERAIS */
-* {
+/*configurações gerais*/
+*{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-html {
-    width: 100%;
-    scroll-behavior: smooth;
-}
-
 body {
-    width: 100%;
-    min-width: 320px;
+    margin: 0;
+    padding: 0;
     background-color: #B2C58C;
     color: #354638;
     font-family: Georgia, serif;
-    overflow-x: hidden;
 }
 
+/*conteudo principal*/
 main {
     width: 100%;
-    overflow: hidden;
 }
 
+/*seçoes do presente*/
 section {
-    width: 100%;
     min-height: 100vh;
     padding: 40px 20px;
     display: flex;
@@ -35,38 +29,39 @@ section {
     text-align: center;
 }
 
-/* CAPA */
+/*capa do presente*/
 .intro h1 {
     font-size: 42px;
-    color: #354638;
+    color:#354638;
     margin-bottom: 20px;
     font-weight: normal;
 }
 
-.intro p {
+.intro p{
+    text-align: center;
     font-size: 18px;
     line-height: 1.8;
     max-width: 500px;
-    margin: 0 auto 30px;
+    margin-bottom: 30px;
 }
 
+/*cartão da capa*/
 .intro-content {
-    position: relative;
-    background-color: #fff;
+    background-color: #FFFFFF;
     width: 100%;
     max-width: 1000px;
     min-height: 71vh;
-    padding: 80px 50px 200px;
+    padding: 80px 50px;
     border: 3px solid white;
-    box-shadow:
-        inset 0 0 0 5px #8ca66a,
-        0 0 0 1px white;
-    overflow: hidden;
+    box-shadow: inset 0 0 0 5px #8ca66a,
+    0 0 0 1px white;
+    border-radius: 0;
 }
 
-.intro-content p {
-    text-align: center;
-    width: 100%;
+/*decoração da capa*/
+.intro-content {
+    position: relative;
+    padding-bottom: 200px;
 }
 
 .flowers-decoration {
@@ -81,10 +76,11 @@ section {
 .lily-decoration {
     position: absolute;
     bottom: 0;
-    left: 0;
+    left: 0%;
     width: 100%;
-    max-width: 100%;
+    max-width: none;
     height: auto;
+    transform: none;
     z-index: 1;
 }
 
@@ -92,934 +88,1019 @@ section {
     position: absolute;
     bottom: -50px;
     left: 53%;
-    transform: translateX(-50%);
+    transform: translateX(-50%) scaleX(1);
     width: 85%;
-    max-width: 100%;
+    max-width: none;
     height: auto;
     z-index: 0;
 }
 
-/* BOTÃO DE MÚSICA */
-.music-button {
-    position: relative;
-    z-index: 5;
-    border: 2px solid #ff8fab;
-    border-radius: 25px;
-    padding: 10px 22px;
-    background-color: #ffe4ec;
-    color: #d6336c;
-    font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: 0.3s ease;
-}
-
-.music-button:hover {
-    background-color: #ffb6c9;
-    border-color: #ff4d79;
-    transform: scale(1.05);
-}
-
-/* BUQUÊ */
-.bouquet-section {
-    background-color: #B2C58C;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 20px;
-    padding: 60px 20px;
+.intro-content p {
     text-align: center;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.bouquet-section {
+  background-color: #B2C58C;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  padding: 60px 20px;
+  text-align: center;
 }
 
 .bouquet-section h2 {
-    color: #354638;
-    font-size: 32px;
+  color: #354638;
+  font-size: 32px;
 }
 
 .bouquet-section p {
-    color: #354638;
-    font-size: 18px;
+  color: #354638;
+  font-size: 18px;
 }
 
+/* BUQUÊ */
 .bouquet {
-    position: relative;
-    width: 100%;
-    max-width: 560px;
-    height: 460px;
-    margin: 35px auto 10px;
-    overflow: hidden;
-    animation: bouquet-sway 5s ease-in-out infinite;
+  position: relative;
+  width: 100%;
+  max-width: 560px;
+  height: 460px;
+  margin: 35px auto 10px;
+  overflow: hidden;
+  animation: bouquet-sway 5s ease-in-out infinite;
 }
 
+/* MOVIMENTO SUAVE DO BUQUÊ */
 @keyframes bouquet-sway {
-    0%, 100% {
-        transform: rotate(0deg);
-    }
-    50% {
-        transform: rotate(1deg);
-    }
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+
+  50% {
+    transform: rotate(1deg);
+  }
 }
 
-/* RAMOS */
+/* CADA RAMO */
 .flower {
-    position: absolute;
-    bottom: 75px;
-    left: 50%;
-    width: 120px;
-    height: 330px;
-    padding: 0;
-    border: none;
-    background: transparent;
-    cursor: pointer;
-    transform: translateX(-50%) rotate(var(--angle));
-    transform-origin: bottom center;
-    z-index: var(--layer);
-    transition: filter 0.3s ease;
+  position: absolute;
+  bottom: 75px;
+  left: 50%;
+  width: 120px;
+  height: 330px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  transform: translateX(-50%) rotate(var(--angle));
+  transform-origin: bottom center;
+  z-index: var(--layer);
+  transition: filter 0.3s ease;
 }
 
 .flower:hover {
-    filter: brightness(1.08);
+  filter: brightness(1.08);
 }
 
+/* POSIÇÃO DOS CINCO RAMOS */
 .flower-one {
-    --angle: -34deg;
-    --layer: 1;
+  --angle: -34deg;
+  --layer: 1;
 }
 
 .flower-two {
-    --angle: -17deg;
-    --layer: 2;
+  --angle: -17deg;
+  --layer: 2;
 }
 
 .flower-three {
-    --angle: 0deg;
-    --layer: 3;
+  --angle: 0deg;
+  --layer: 3;
 }
 
 .flower-four {
-    --angle: 17deg;
-    --layer: 2;
+  --angle: 17deg;
+  --layer: 2;
 }
 
 .flower-five {
-    --angle: 34deg;
-    --layer: 1;
+  --angle: 34deg;
+  --layer: 1;
 }
 
 /* CAULE */
 .stem {
-    position: absolute;
-    bottom: 0;
-    left: 50%;
-    width: 5px;
-    height: 310px;
-    background: linear-gradient(
-        to right,
-        #52764c,
-        #9ab477,
-        #557a4c
-    );
-    border-radius: 50%;
-    transform: translateX(-50%) rotate(-3deg);
-    transform-origin: bottom;
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 5px;
+  height: 310px;
+  background: linear-gradient(
+    to right,
+    #52764c,
+    #9ab477,
+    #557a4c
+  );
+  border-radius: 50%;
+  transform: translateX(-50%) rotate(-3deg);
+  transform-origin: bottom;
 }
 
 /* FOLHAS */
 .leaf {
-    position: absolute;
-    width: 43px;
-    height: 100px;
-    background: linear-gradient(
-        120deg,
-        #c0d5a2,
-        #8eae78 45%,
-        #52764e
-    );
-    border-radius: 90% 8% 90% 8%;
-    box-shadow: inset 3px 2px 6px #ffffff45;
-}
-
-.leaf::after {
-    content: "";
-    position: absolute;
-    left: 50%;
-    top: 12%;
-    width: 2px;
-    height: 75%;
-    background: #d6e3b5aa;
-    border-radius: 50%;
-    transform: rotate(-12deg);
-}
-
-.leaf::before {
-    content: "";
-    position: absolute;
-    width: 3px;
-    height: 35px;
-    background: #66875a;
-    border-radius: 50%;
-    bottom: -20px;
-    left: 50%;
-    transform: rotate(-15deg);
-    transform-origin: top;
+  position: absolute;
+  width: 48px;
+  height: 105px;
+  background: linear-gradient(
+    135deg,
+    #a8c58b,
+    #557b4c 65%,
+    #385b3a
+  );
+  border-radius: 100% 0 100% 0;
+  box-shadow: inset 3px 0 5px #d4e0ad55;
 }
 
 .leaf-one {
-    bottom: 75px;
-    left: 12px;
-    transform: rotate(-48deg);
+  bottom: 75px;
+  left: 12px;
+  transform: rotate(-48deg);
 }
 
 .leaf-two {
-    bottom: 125px;
-    right: 8px;
-    transform: rotate(48deg) scaleX(-1);
+  bottom: 125px;
+  right: 8px;
+  transform: rotate(48deg) scaleX(-1);
 }
 
-/* SININHOS */
+
+/* FLORES DE LÍRIO-DO-VALE */
 .bell {
-    position: absolute;
-    width: 32px;
-    height: 39px;
-    background: transparent;
-    border-radius: 0;
+  position: absolute;
+  width: 32px;
+  height: 39px;
+  background: transparent;
+  border-radius: 0;
+  filter: none;
 }
 
+
+
+/* LIGAÇÕES ENTRE SININHOS E CAULES */
 .bell::before {
-    content: "";
-    position: absolute;
-    top: 45%;
-    left: 50%;
-    width: var(--twig-length, 25px);
-    height: 2px;
-    background: #66875a;
-    border-radius: 5px;
-    transform-origin: left center;
-    transform: rotate(var(--twig-angle, 0deg));
-    z-index: 0;
+  content: "";
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  width: var(--twig-length, 25px);
+  height: 2px;
+  background: #66875a;
+  border-radius: 5px;
+  transform-origin: left center;
+  transform: rotate(var(--twig-angle, 0deg));
+  z-index: 0;
 }
 
+/* PARTE BRANCA DO SININHO */
 .bell::after {
-    content: "";
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(
-        145deg,
-        #fff 15%,
-        #fffaf7 65%,
-        #eadbd9
-    );
-    border-radius: 48% 48% 45% 45%;
-    clip-path: polygon(
-        0 0, 100% 0, 100% 72%,
-        82% 100%, 62% 78%, 40% 100%,
-        18% 78%, 0 100%
-    );
-    filter: drop-shadow(0 2px 2px #334b3040);
-    z-index: 1;
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    145deg,
+    #ffffff 15%,
+    #fffaf7 65%,
+    #eadbd9
+  );
+  border-radius: 48% 48% 45% 45%;
+  clip-path: polygon(
+    0 0, 100% 0, 100% 72%,
+    82% 100%, 62% 78%, 40% 100%,
+    18% 78%, 0 100%
+  );
+  filter: drop-shadow(0 2px 2px #334b3040);
+  z-index: 1;
 }
 
-/* POSIÇÃO DOS SININHOS */
-.flower-one .bell-one {
-    top: 25px;
-    left: 12px;
-    transform: rotate(-35deg) scale(.9);
-    --twig-length: 32px;
-    --twig-angle: 0deg;
+/* DISTRIBUIÇÃO DAS FLORES EM CADA RAMO */
+.bell-one {
+  top: 42px;
+  left: 18px;
+  transform: rotate(-25deg);
 }
 
-.flower-one .bell-two {
-    top: 75px;
-    left: 48px;
-    transform: rotate(15deg) scale(1.05);
-    --twig-length: 4px;
-    --twig-angle: 180deg;
+.bell-two {
+  top: 80px;
+  left: 58px;
+  transform: rotate(12deg);
 }
 
-.flower-one .bell-three {
-    top: 115px;
-    left: 0;
-    transform: rotate(-40deg) scale(.9);
-    --twig-length: 44px;
-    --twig-angle: 0deg;
+.bell-three {
+  top: 115px;
+  left: 5px;
+  transform: rotate(-35deg);
 }
 
-.flower-one .bell-four {
-    top: 155px;
-    left: 43px;
-    transform: rotate(20deg);
-    --twig-length: 1px;
-    --twig-angle: 0deg;
+.bell-four {
+  top: 145px;
+  left: 55px;
+  transform: rotate(20deg);
 }
 
-.flower-two .bell-one {
-    top: 15px;
-    left: 10px;
-    transform: rotate(10deg) scale(.9);
-    --twig-length: 30px;
-    --twig-angle: 10deg;
-}
-
-.flower-two .bell-two {
-    top: 65px;
-    left: 0;
-    transform: rotate(-30deg);
-    --twig-length: 44px;
-    --twig-angle: 0deg;
-}
-
-.flower-two .bell-three {
-    top: 105px;
-    left: 55px;
-    transform: rotate(25deg) scale(.9);
-    --twig-length: 11px;
-    --twig-angle: 180deg;
-}
-
-.flower-two .bell-four {
-    top: 150px;
-    left: 12px;
-    transform: rotate(-15deg);
-    --twig-length: 32px;
-    --twig-angle: 0deg;
-}
-
-.flower-three .bell-one {
-    top: 5px;
-    left: 10px;
-    transform: rotate(5deg) scale(1.05);
-    --twig-length: 25px;
-    --twig-angle: 0deg;
-}
-
-.flower-three .bell-two {
-    top: 55px;
-    left: 5px;
-    transform: rotate(-25deg);
-    --twig-length: 39px;
-    --twig-angle: 0deg;
-}
-
-.flower-three .bell-three {
-    top: 95px;
-    left: 60px;
-    transform: rotate(20deg);
-    --twig-length: 16px;
-    --twig-angle: 180deg;
-}
-
-.flower-three .bell-four {
-    top: 140px;
-    left: 15px;
-    transform: rotate(-10deg) scale(.9);
-    --twig-length: 29px;
-    --twig-angle: 0deg;
-}
-
-.flower-four .bell-one {
-    top: 20px;
-    left: 55px;
-    transform: rotate(25deg);
-    --twig-length: 35px;
-    --twig-angle: 180deg;
-}
-
-.flower-four .bell-two {
-    top: 70px;
-    left: 10px;
-    transform: rotate(-20deg) scale(.9);
-    --twig-length: 34px;
-    --twig-angle: 0deg;
-}
-
-.flower-four .bell-three {
-    top: 110px;
-    left: 60px;
-    transform: rotate(30deg);
-    --twig-length: 16px;
-    --twig-angle: 180deg;
-}
-
-.flower-four .bell-four {
-    top: 155px;
-    left: 20px;
-    transform: rotate(-15deg);
-    --twig-length: 24px;
-    --twig-angle: 0deg;
-}
-
-.flower-five .bell-one {
-    top: 30px;
-    left: 60px;
-    transform: rotate(35deg) scale(.9);
-    --twig-length: 42px;
-    --twig-angle: 180deg;
-}
-
-.flower-five .bell-two {
-    top: 75px;
-    left: 15px;
-    transform: rotate(-15deg);
-    --twig-length: 29px;
-    --twig-angle: 0deg;
-}
-
-.flower-five .bell-three {
-    top: 115px;
-    left: 65px;
-    transform: rotate(30deg) scale(1.05);
-    --twig-length: 21px;
-    --twig-angle: 180deg;
-}
-
-.flower-five .bell-four {
-    top: 150px;
-    left: 25px;
-    transform: rotate(-20deg);
-    --twig-length: 19px;
-    --twig-angle: 0deg;
-}
-
-/* LAÇO */
+/* LAÇO ROSA */
 .bouquet-ribbon {
-    position: absolute;
-    bottom: 45px;
-    left: 50%;
-    width: 150px;
-    height: 90px;
-    transform: translateX(-50%);
-    z-index: 5;
-    pointer-events: none;
+  position: absolute;
+  bottom: 45px;
+  left: 50%;
+  width: 150px;
+  height: 90px;
+  transform: translateX(-50%);
+  z-index: 5;
+  pointer-events: none;
 }
 
+/* PONTAS ATRÁS */
 .ribbon-tail {
-    position: absolute;
-    top: 38px;
-    width: 38px;
-    height: 58px;
-    background: linear-gradient(90deg, #e98fa9, #ffd1dc);
-    border: 2px solid #d87995;
-    clip-path: polygon(
-        0 0, 100% 0, 75% 100%,
-        50% 82%, 20% 100%
-    );
-    z-index: 1;
+  position: absolute;
+  top: 38px;
+  width: 38px;
+  height: 58px;
+  background: linear-gradient(90deg, #e98fa9, #ffd1dc);
+  border: 2px solid #d87995;
+  clip-path: polygon(0 0, 100% 0, 75% 100%, 50% 82%, 20% 100%);
+  z-index: 1;
 }
 
 .ribbon-tail-left {
-    left: 38px;
-    transform: rotate(15deg);
+  left: 38px;
+  transform: rotate(15deg);
 }
 
 .ribbon-tail-right {
-    right: 38px;
-    transform: rotate(-15deg);
+  right: 38px;
+  transform: rotate(-15deg);
 }
 
+/* VOLTAS DO LAÇO */
 .ribbon-loop {
-    position: absolute;
-    top: 5px;
-    width: 65px;
-    height: 48px;
-    background: linear-gradient(145deg, #ffd1dc, #e98fa9);
-    border: 2px solid #d87995;
-    border-radius: 70% 30% 65% 35%;
-    box-shadow: inset 0 3px 6px #ffffff99;
-    z-index: 2;
+  position: absolute;
+  top: 5px;
+  width: 65px;
+  height: 48px;
+  background: linear-gradient(145deg, #ffd1dc, #e98fa9);
+  border: 2px solid #d87995;
+  border-radius: 70% 30% 65% 35%;
+  box-shadow: inset 0 3px 6px #ffffff99;
+  z-index: 2;
 }
 
 .ribbon-left {
-    left: 5px;
-    transform: rotate(25deg);
+  left: 5px;
+  transform: rotate(25deg);
 }
 
 .ribbon-right {
-    right: 5px;
-    transform: scaleX(-1) rotate(25deg);
+  right: 5px;
+  transform: scaleX(-1) rotate(25deg);
 }
 
+/* NÓ CENTRAL */
 .ribbon-knot {
-    position: absolute;
-    top: 25px;
-    left: 61px;
-    width: 30px;
-    height: 30px;
-    background: #df7895;
-    border: 2px solid #c96783;
-    border-radius: 40%;
-    z-index: 3;
+  position: absolute;
+  top: 25px;
+  left: 61px;
+  width: 30px;
+  height: 30px;
+  background: #df7895;
+  border: 2px solid #c96783;
+  border-radius: 40%;
+  z-index: 3;
 }
-
-/* MENSAGENS DAS FLORES */
+/* JANELA DA MENSAGEM */
 .flower-message[hidden] {
-    display: none !important;
+  display: none !important;
 }
 
 .flower-message {
-    position: fixed;
-    inset: 0;
-    z-index: 100;
-    background: #263626aa;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 20px;
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  background: #263626aa;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
 }
 
 .message-card {
-    position: relative;
-    width: 100%;
-    max-width: 400px;
-    padding: 45px 30px;
-    background: #fffaf5;
-    border: 3px solid #e8bdc5;
-    color: #704452;
-    text-align: center;
-    box-shadow: 0 10px 35px #00000040;
-    animation: message-appear .3s ease;
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  padding: 45px 30px;
+  background: #fffaf5;
+  border: 3px solid #e8bdc5;
+  color: #704452;
+  text-align: center;
+  box-shadow: 0 10px 35px #00000040;
+  animation: message-appear 0.3s ease;
 }
 
 @keyframes message-appear {
-    from {
-        opacity: 0;
-        transform: scale(.85);
-    }
-    to {
-        opacity: 1;
-        transform: scale(1);
-    }
+  from {
+    opacity: 0;
+    transform: scale(0.85);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
 }
 
 .message-card p {
-    font-size: 22px;
-    line-height: 1.6;
-    overflow-wrap: anywhere;
+  font-family: Georgia, serif;
+  font-size: 22px;
+  line-height: 1.6;
 }
 
 .message-card span {
-    font-size: 15px;
+  font-size: 15px;
 }
 
 .close-message {
-    position: absolute;
-    top: 8px;
-    right: 15px;
-    border: none;
-    background: transparent;
-    color: #704452;
-    font-size: 30px;
-    cursor: pointer;
+  position: absolute;
+  top: 8px;
+  right: 15px;
+  border: none;
+  background: transparent;
+  color: #704452;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+/* CELULARES */
+@media (max-width: 600px) {
+  .bouquet {
+    height: 390px;
+    max-width: 430px;
+  }
+
+  .flower {
+    transform: translateX(-50%) rotate(var(--angle)) scale(0.82);
+    transform-origin: bottom center;
+  }
+
+  .bouquet-ribbon {
+    transform: translateX(-50%) scale(0.85);
+  }
+
+  .message-card p {
+    font-size: 19px;
+  }
+}
+
+/* DISTRIBUIÇÃO NATURAL DAS FLORES */
+
+/* Ramo da esquerda */
+.flower-one .bell-one {
+  top: 25px;
+  left: 12px;
+  transform: rotate(-35deg) scale(0.9);
+}
+
+.flower-one .bell-two {
+  top: 75px;
+  left: 48px;
+  transform: rotate(15deg) scale(1.05);
+}
+
+.flower-one .bell-three {
+  top: 115px;
+  left: 0;
+  transform: rotate(-40deg) scale(0.9);
+}
+
+.flower-one .bell-four {
+  top: 155px;
+  left: 43px;
+  transform: rotate(20deg);
+}
+
+/* Segundo ramo */
+.flower-two .bell-one {
+  top: 15px;
+  left: 35px;
+  transform: rotate(10deg) scale(0.9);
+}
+
+.flower-two .bell-two {
+  top: 65px;
+  left: 0;
+  transform: rotate(-30deg);
+}
+
+.flower-two .bell-three {
+  top: 105px;
+  left: 55px;
+  transform: rotate(25deg) scale(0.9);
+}
+
+.flower-two .bell-four {
+  top: 150px;
+  left: 12px;
+  transform: rotate(-15deg);
+}
+
+/* Ramo central */
+.flower-three .bell-one {
+  top: 5px;
+  left: 45px;
+  transform: rotate(5deg) scale(1.05);
+}
+
+.flower-three .bell-two {
+  top: 55px;
+  left: 5px;
+  transform: rotate(-25deg);
+}
+
+.flower-three .bell-three {
+  top: 95px;
+  left: 60px;
+  transform: rotate(20deg);
+}
+
+.flower-three .bell-four {
+  top: 140px;
+  left: 15px;
+  transform: rotate(-10deg) scale(0.9);
+}
+
+/* Quarto ramo */
+.flower-four .bell-one {
+  top: 20px;
+  left: 55px;
+  transform: rotate(25deg);
+}
+
+.flower-four .bell-two {
+  top: 70px;
+  left: 10px;
+  transform: rotate(-20deg) scale(0.9);
+}
+
+.flower-four .bell-three {
+  top: 110px;
+  left: 60px;
+  transform: rotate(30deg);
+}
+
+.flower-four .bell-four {
+  top: 155px;
+  left: 20px;
+  transform: rotate(-15deg);
+}
+
+/* Ramo da direita */
+.flower-five .bell-one {
+  top: 30px;
+  left: 60px;
+  transform: rotate(35deg) scale(0.9);
+}
+
+.flower-five .bell-two {
+  top: 75px;
+  left: 15px;
+  transform: rotate(-15deg);
+}
+
+.flower-five .bell-three {
+  top: 115px;
+  left: 65px;
+  transform: rotate(30deg) scale(1.05);
+}
+
+.flower-five .bell-four {
+  top: 150px;
+  left: 25px;
+  transform: rotate(-20deg);
 }
 
 
-/* =================================
-   LIVRO
-================================= */
+/* ACABAMENTO DAS FOLHAS */
 
-.book-section {
-    background-color: #B2C58C;
-    padding: 60px 20px;
+.leaf {
+  width: 43px;
+  height: 100px;
+  background: linear-gradient(
+    120deg,
+    #c0d5a2 0%,
+    #8eae78 45%,
+    #52764e 100%
+  );
+  border-radius: 90% 8% 90% 8%;
+  box-shadow: inset 3px 2px 6px #ffffff45;
 }
 
-.book-section h2 {
-    color: #354638;
-    font-size: 32px;
-    margin-bottom: 20px;
+/* NERVURA CENTRAL */
+.leaf::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 12%;
+  width: 2px;
+  height: 75%;
+  background: #d6e3b5aa;
+  border-radius: 50%;
+  transform: rotate(-12deg);
 }
 
-/* ESTRUTURA DO LIVRO */
+/* POSIÇÃO DAS FOLHAS */
+.leaf-one {
+  bottom: 75px;
+  left: 12px;
+  transform: rotate(-48deg);
+}
+
+.leaf-two {
+  bottom: 125px;
+  right: 8px;
+  transform: rotate(48deg) scaleX(-1);
+}
+
+/* PEQUENAS HASTES DAS FOLHAS */
+.leaf {
+  position: absolute;
+}
+
+.leaf::before {
+  content: "";
+  position: absolute;
+  width: 3px;
+  height: 35px;
+  background: #66875a;
+  border-radius: 50%;
+  bottom: -20px;
+  left: 50%;
+  transform: rotate(-15deg);
+  transform-origin: top;
+}
+
+/* HASTES INDIVIDUAIS DOS CINCO RAMOS */
+
+/* Primeiro ramo */
+.flower-one .bell-one { --stem-length: 40px; --stem-angle: 45deg; }
+.flower-one .bell-two { --stem-length: 25px; --stem-angle: -5deg; }
+.flower-one .bell-three { --stem-length: 55px; --stem-angle: 55deg; }
+.flower-one .bell-four { --stem-length: 25px; --stem-angle: 0deg; }
+
+/* Segundo ramo */
+.flower-two .bell-one { --stem-length: 30px; --stem-angle: 10deg; }
+.flower-two .bell-two { --stem-length: 55px; --stem-angle: 55deg; }
+.flower-two .bell-three { --stem-length: 30px; --stem-angle: -15deg; }
+.flower-two .bell-four { --stem-length: 40px; --stem-angle: 45deg; }
+
+/* Ramo central */
+.flower-three .bell-one { --stem-length: 25px; --stem-angle: 0deg; }
+.flower-three .bell-two { --stem-length: 50px; --stem-angle: 50deg; }
+.flower-three .bell-three { --stem-length: 35px; --stem-angle: -25deg; }
+.flower-three .bell-four { --stem-length: 40px; --stem-angle: 40deg; }
+
+/* Quarto ramo */
+.flower-four .bell-one { --stem-length: 35px; --stem-angle: -20deg; }
+.flower-four .bell-two { --stem-length: 45px; --stem-angle: 45deg; }
+.flower-four .bell-three { --stem-length: 35px; --stem-angle: -25deg; }
+.flower-four .bell-four { --stem-length: 35px; --stem-angle: 35deg; }
+
+/* Quinto ramo */
+.flower-five .bell-one { --stem-length: 35px; --stem-angle: -25deg; }
+.flower-five .bell-two { --stem-length: 40px; --stem-angle: 40deg; }
+.flower-five .bell-three { --stem-length: 45px; --stem-angle: -35deg; }
+.flower-five .bell-four { --stem-length: 35px; --stem-angle: 30deg; }
+
+/* CONEXÃO DOS SININHOS COM O CAULE PRINCIPAL */
+
+/* Primeiro ramo */
+.flower-one .bell-one { --twig-length: 32px; --twig-angle: 0deg; }
+.flower-one .bell-two { --twig-length: 4px; --twig-angle: 180deg; }
+.flower-one .bell-three { --twig-length: 44px; --twig-angle: 0deg; }
+.flower-one .bell-four { --twig-length: 1px; --twig-angle: 0deg; }
+
+/* Segundo ramo */
+.flower-two .bell-one {
+  top: 15px;
+  left: 10px;
+  transform: rotate(10deg) scale(.9);
+}
+.flower-two .bell-two { --twig-length: 44px; --twig-angle: 0deg; }
+.flower-two .bell-three { --twig-length: 11px; --twig-angle: 180deg; }
+.flower-two .bell-four { --twig-length: 32px; --twig-angle: 0deg; }
+
+/* Ramo central */
+.flower-three .bell-one {
+  top: 5px;
+  left: 10px;
+  transform: rotate(5deg) scale(1.05);
+}
+.flower-three .bell-two { --twig-length: 39px; --twig-angle: 0deg; }
+.flower-three .bell-three { --twig-length: 16px; --twig-angle: 180deg; }
+.flower-three .bell-four { --twig-length: 29px; --twig-angle: 0deg; }
+
+/* Quarto ramo */
+.flower-four .bell-one { --twig-length: 35px; --twig-angle: 180deg; }
+.flower-four .bell-two { --twig-length: 34px; --twig-angle: 0deg; }
+.flower-four .bell-three { --twig-length: 16px; --twig-angle: 180deg; }
+.flower-four .bell-four { --twig-length: 24px; --twig-angle: 0deg; }
+
+/* Quinto ramo */
+.flower-five .bell-one { --twig-length: 42px; --twig-angle: 180deg; }
+.flower-five .bell-two { --twig-length: 29px; --twig-angle: 0deg; }
+.flower-five .bell-three { --twig-length: 21px; --twig-angle: 180deg; }
+.flower-five .bell-four { --twig-length: 19px; --twig-angle: 0deg; }
+
+/* ===== LIVRO ===== */
+
 .book {
-    position: relative;
-    width: min(88vw, 390px);
-    height: 540px;
-    margin: 35px auto;
-    perspective: 1800px;
-    background: #32164F;
-    border: 3px solid #70439A;
-    border-radius: 9px 16px 16px 9px;
-    box-shadow: 8px 12px 22px #26362666;
-    transition: width .9s ease;
+  position: relative;
+  width: min(88vw, 390px);
+  height: 540px;
+  margin: 35px auto;
+  perspective: 1800px;
+  background: #32164F;
+  border: 3px solid #70439A;
+  border-radius: 9px 16px 16px 9px;
+  box-shadow: 8px 12px 22px #26362666;
+  transition: width 0.9s ease;
 }
 
+/* TAMANHO DO LIVRO ABERTO */
 .book.is-open {
-    width: min(94vw, 780px);
+  width: min(94vw, 780px);
 }
 
 /* LOMBADA */
 .book::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    left: 50%;
-    width: 14px;
-    transform: translateX(-50%);
-    background: linear-gradient(
-        to right,
-        #1c0b2b,
-        #70439A,
-        #1c0b2b
-    );
-    z-index: 12;
-    opacity: 0;
-    pointer-events: none;
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 14px;
+  transform: translateX(-50%);
+  background: linear-gradient(
+    to right,
+    #1c0b2b,
+    #70439A,
+    #1c0b2b
+  );
+  z-index: 12;
+  opacity: 0;
+  pointer-events: none;
 }
 
 .book.is-open::before {
-    opacity: 1;
+  opacity: 1;
 }
 
-/* PÁGINAS */
+/* ===== PÁGINAS ===== */
+
 .book-spread {
-    position: absolute;
-    inset: 17px 18px;
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    padding: 12px;
-    overflow: hidden;
-    background: #F0E7F7;
-    visibility: hidden;
-    opacity: 0;
-    z-index: 10;
-    transition: opacity .3s ease;
+  position: absolute;
+  inset: 17px 18px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 12px;
+  overflow: hidden;
+  background: #F0E7F7;
+  visibility: hidden;
+  opacity: 0;
+  z-index: 10;
+  transition: opacity 0.3s ease;
 }
 
 .book.is-open .book-spread {
-    visibility: visible;
-    opacity: 1;
+  visibility: visible;
+  opacity: 1;
 }
 
 .book-page {
-    position: relative;
-    min-width: 0;
-    min-height: 0;
-    padding: 42px 24px 80px;
-    background: linear-gradient(
-        90deg,
-        #e8dced,
-        #F0E7F7
-    );
-    color: #382342;
-    text-align: center;
-    font-family: Georgia, serif;
+  position: relative;
+  min-width: 0;
+  padding: 42px 24px 80px;
+  background: linear-gradient(
+    90deg,
+    #e8dced,
+    #F0E7F7
+  );
+  color: #382342;
+  text-align: center;
+  font-family: Georgia, serif;
 }
 
 .left-page {
-    border-right: 1px solid #c6afd6;
-    box-shadow: inset -8px 0 12px #70439A22;
+  border-right: 1px solid #c6afd6;
+  box-shadow: inset -8px 0 12px #70439A22;
 }
 
 .right-page {
-    box-shadow: inset 8px 0 12px #70439A22;
+  box-shadow: inset 8px 0 12px #70439A22;
 }
 
 .book-page h3,
 .page-face h3 {
-    margin-bottom: 22px;
-    color: #70439A;
-    font-size: 23px;
-    overflow-wrap: anywhere;
+  margin-bottom: 22px;
+  color: #70439A;
+  font-size: 23px;
 }
 
 .book-page p,
 .page-face p {
-    line-height: 1.8;
-    white-space: pre-wrap;
-    overflow-wrap: anywhere;
+  line-height: 1.8;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
 }
 
-/* NAVEGAÇÃO */
+/* ===== NAVEGAÇÃO ===== */
+
 .book-navigation {
-    position: absolute;
-    left: 8px;
-    right: 8px;
-    bottom: 15px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 5px;
-    z-index: 40;
+  position: absolute;
+  left: 10px;
+  right: 10px;
+  bottom: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px;
+  z-index: 20;
 }
 
 .book-navigation button,
 #close-book {
-    padding: 9px 10px;
-    border: 1px solid #70439A;
-    border-radius: 20px;
-    background: #70439A;
-    color: white;
-    cursor: pointer;
-    font-family: Georgia, serif;
-    font-size: 12px;
-    white-space: nowrap;
+  padding: 9px 10px;
+  border: 1px solid #70439A;
+  border-radius: 20px;
+  background: #70439A;
+  color: white;
+  cursor: pointer;
+  font-family: Georgia, serif;
+  font-size: 12px;
+  white-space: nowrap;
 }
 
 .book-navigation button:disabled {
-    opacity: .4;
-    cursor: not-allowed;
+  opacity: 0.4;
+  cursor: not-allowed;
 }
 
-/* FOLHA ANIMADA */
+/* ===== FOLHA QUE VIRA ===== */
+
 .page-turn {
-    position: absolute;
-    top: 12px;
-    right: 12px;
-    bottom: 12px;
-    width: calc(50% - 12px);
-    z-index: 15;
-    transform-style: preserve-3d;
-    pointer-events: none;
-    visibility: hidden;
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  bottom: 12px;
+  width: calc(50% - 12px);
+  z-index: 7;
+  transform-style: preserve-3d;
+  pointer-events: none;
+  visibility: hidden;
 }
 
 .page-turn.turn-next,
 .page-turn.turn-previous {
-    visibility: visible;
+  visibility: visible;
 }
 
 .page-face {
-    position: absolute;
-    inset: 0;
-    padding: 42px 24px;
-    overflow: hidden;
-    background: #F0E7F7;
-    color: #382342;
-    text-align: center;
-    font-family: Georgia, serif;
-    backface-visibility: hidden;
+  position: absolute;
+  inset: 0;
+  padding: 42px 24px;
+  overflow: hidden;
+  background: #F0E7F7;
+  color: #382342;
+  text-align: center;
+  font-family: Georgia, serif;
+  backface-visibility: hidden;
 }
 
 .page-front {
-    background: linear-gradient(
-        90deg,
-        #e8dced,
-        #F0E7F7
-    );
+  background: linear-gradient(
+    90deg,
+    #e8dced,
+    #F0E7F7
+  );
 }
 
 .page-back {
-    transform: rotateY(180deg);
-    background: linear-gradient(
-        270deg,
-        #e8dced,
-        #F0E7F7
-    );
+  transform: rotateY(180deg);
+  background: linear-gradient(
+    270deg,
+    #e8dced,
+    #F0E7F7
+  );
 }
 
-/* ANIMAÇÃO */
+/* VIRAR PARA A PRÓXIMA */
 .page-turn.turn-next {
-    transform-origin: left center;
-    animation: turnNext .8s ease-in-out forwards;
+  transform-origin: left center;
+  animation: turnNext 0.8s ease-in-out forwards;
 }
 
+/* VOLTAR PARA A ANTERIOR */
 .page-turn.turn-previous {
-    left: 12px;
-    right: auto;
-    transform-origin: right center;
-    animation: turnPrevious .8s ease-in-out forwards;
+  left: 12px;
+  right: auto;
+  transform-origin: right center;
+  animation: turnPrevious 0.8s ease-in-out forwards;
 }
 
 @keyframes turnNext {
-    from {
-        transform: rotateY(0deg);
-    }
-    to {
-        transform: rotateY(-180deg);
-    }
+  from {
+    transform: rotateY(0deg);
+  }
+
+  to {
+    transform: rotateY(-180deg);
+  }
 }
 
 @keyframes turnPrevious {
-    from {
-        transform: rotateY(0deg);
-    }
-    to {
-        transform: rotateY(180deg);
-    }
+  from {
+    transform: rotateY(0deg);
+  }
+
+  to {
+    transform: rotateY(180deg);
+  }
 }
 
-/* CAPA */
+/* ===== CAPA ===== */
+
 .book-cover {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    z-index: 30;
-    transform-origin: left center;
-    transform-style: preserve-3d;
-    transition:
-        left .9s ease,
-        width .9s ease,
-        transform 1.3s ease;
-    cursor: pointer;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 30;
+  transform-origin: left center;
+  transform-style: preserve-3d;
+  transition:
+    left 0.9s ease,
+    width 0.9s ease,
+    transform 1.3s ease;
+  cursor: pointer;
 }
 
 .cover-front,
 .cover-inside {
-    position: absolute;
-    inset: 0;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 22px;
-    border: 2px solid #D8BD82;
-    border-radius: 8px 14px 14px 8px;
-    text-align: center;
-    backface-visibility: hidden;
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  border: 2px solid #D8BD82;
+  border-radius: 8px 14px 14px 8px;
+  text-align: center;
+  backface-visibility: hidden;
 }
 
 .cover-front {
-    background: linear-gradient(
-        145deg,
-        #70439A,
-        #482366 45%,
-        #32164F
-    );
-    box-shadow: inset 0 0 25px #1c0b2b88;
-    color: #F5E9D0;
+  background: linear-gradient(
+    145deg,
+    #70439A,
+    #482366 45%,
+    #32164F
+  );
+  box-shadow: inset 0 0 25px #1c0b2b88;
+  color: #F5E9D0;
 }
 
 .cover-inside {
-    transform: rotateY(180deg);
-    background: linear-gradient(
-        145deg,
-        #482366,
-        #32164F
-    );
-    color: #F5E9D0;
-    font-family: Georgia, serif;
-    font-size: 22px;
-    box-shadow: inset 0 0 25px #1c0b2b88;
+  transform: rotateY(180deg);
+  background: linear-gradient(
+    145deg,
+    #482366,
+    #32164F
+  );
+  color: #F5E9D0;
+  font-family: Georgia, serif;
+  font-size: 22px;
+  box-shadow: inset 0 0 25px #1c0b2b88;
 }
 
 .cover-front::before,
 .cover-inside::before {
-    content: "";
-    position: absolute;
-    inset: 12px;
-    border: 1px solid #D8BD82;
-    border-radius: 4px 10px 10px 4px;
-    pointer-events: none;
+  content: "";
+  position: absolute;
+  inset: 12px;
+  border: 1px solid #D8BD82;
+  border-radius: 4px 10px 10px 4px;
+  pointer-events: none;
 }
 
 .cover-front h3 {
-    color: #F5E9D0;
-    font-family: Georgia, serif;
-    font-size: 30px;
-    font-weight: normal;
+  color: #F5E9D0;
+  font-family: Georgia, serif;
+  font-size: 30px;
+  font-weight: normal;
 }
 
 .cover-front p {
-    color: #E8D7F2;
-    font-size: 16px;
+  color: #E8D7F2;
+  font-size: 16px;
 }
 
 .cover-decoration {
-    color: #E8C987;
-    font-size: 32px;
+  color: #E8C987;
+  font-size: 32px;
 }
 
 .cover-inside span {
-    color: #E8C987;
-    font-size: 36px;
+  color: #E8C987;
+  font-size: 36px;
 }
 
 /* CAPA ABERTA */
 .book.is-open .book-cover {
-    left: 50%;
-    width: 50%;
-    transform: rotateY(-180deg);
-    z-index: 5;
-    pointer-events: none;
+  left: 50%;
+  width: 50%;
+  transform: rotateY(-180deg);
+  z-index: 5;
+  pointer-events: none;
 }
 
 /* BOTÃO FECHAR */
 #close-book {
-    display: none;
-    position: absolute;
-    top: 8px;
-    right: 8px;
-    z-index: 40;
+  display: none;
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 40;
 }
 
 .book.is-open #close-book {
-    display: block;
+  display: block;
 }
 
-/* =================================
-   RESPONSIVIDADE DO LIVRO
-================================= */
+/* ===== CELULARES ===== */
 
 @media (max-width: 600px) {
+  .book {
+    height: 480px;
+  }
 
-    .book {
-        width: 88vw;
-        height: 480px;
-    }
+  .book.is-open {
+    width: 94vw;
+  }
 
-    .book.is-open {
-        width: 94vw;
-    }
+  .book-page,
+  .page-face {
+    padding: 30px 11px 75px;
+  }
 
-    .book-spread {
-        inset: 12px 8px;
-        padding: 5px;
-    }
+  .book-page h3,
+  .page-face h3 {
+    font-size: 17px;
+  }
 
-    .book-page,
-    .page-face {
-        padding: 35px 9px 75px;
-    }
+  .book-page p,
+  .page-face p {
+    font-size: 12px;
+    line-height: 1.6;
+  }
 
-    .book-page h3,
-    .page-face h3 {
-        font-size: 16px;
-        margin-bottom: 15px;
-    }
+  .book-navigation button {
+    padding: 8px 9px;
+    font-size: 11px;
+  }
 
-    .book-page p,
-    .page-face p {
-        font-size: 11px;
-        line-height: 1.55;
-    }
+  .cover-front h3 {
+    font-size: 25px;
+  }
 
-    .book-navigation {
-        left: 4px;
-        right: 4px;
-        bottom: 12px;
-        gap: 3px;
-    }
+  .cover-front p {
+    font-size: 14px;
+  }
 
-    .book-navigation button {
-        padding: 7px 6px;
-        font-size: 10px;
-    }
-
-    .cover-front h3 {
-        font-size: 25px;
-    }
-
-    .cover-front p {
-        font-size: 14px;
-    }
-
-    #close-book {
-        top: 5px;
-        right: 5px;
-        font-size: 10px;
-        padding: 7px 8px;
-        transform: none;
-    }
+  #close-book {
+    font-size: 11px;
+    padding: 8px 10px;
+  }
+}
+#close-book {
+  transform: translate(-110px, -7px)
 }
 
-/* =================================
-   SURPRESA FINAL
-================================= */
+/* ===== SURPRESA FINAL ===== */
 
 .final-section {
-    width: 100%;
     min-height: 100vh;
     background-color: #B2C58C;
     display: flex;
@@ -1029,10 +1110,9 @@ section {
 }
 
 .final-card {
-    position: relative;
     width: 100%;
     max-width: 950px;
-    min-height: 500px;
+    min-height: 1162px;
     height: auto;
     background-color: #405638;
     border: 3px solid #49345F;
@@ -1041,30 +1121,27 @@ section {
     text-align: center;
     color: white;
     font-family: Georgia, serif;
-    overflow-wrap: anywhere;
 }
 
 .final-card h2 {
     color: white;
     margin-bottom: 35px;
-    font-size: 30px;
 }
 
 .final-card p {
     color: white;
-    font-size: 16px;
     line-height: 1.9;
-    overflow-wrap: anywhere;
-    word-break: normal;
+}
+
+.final-card {
+    position: relative;
 }
 
 /* ESTRELAS */
 .stars {
     position: absolute;
     width: 110px;
-    max-width: 20%;
     height: auto;
-    pointer-events: none;
 }
 
 .stars-top-left {
@@ -1081,9 +1158,7 @@ section {
 .cat {
     position: absolute;
     width: 120px;
-    max-width: 22%;
     height: auto;
-    pointer-events: none;
 }
 
 .cat-orange {
@@ -1098,230 +1173,27 @@ section {
     transform: rotate(210deg);
 }
 
-.cat-bottom {
-    display: block;
-    position: relative;
-    width: 120px;
-    max-width: 35%;
-    height: auto;
-    margin: 35px auto 0;
+.cat-cat cat-bottom {
+  margin: 35px auto 0;
 }
 
-/* =================================
-   AJUSTES GERAIS PARA CELULARES
-================================= */
-
-@media (max-width: 600px) {
-
-    body {
-        width: 100%;
-        overflow-x: hidden;
-    }
-
-    section {
-        width: 100%;
-        min-height: 100vh;
-        padding: 30px 14px;
-    }
-
-    /* CAPA */
-    .intro-content {
-        width: 100%;
-        min-height: 600px;
-        padding: 65px 18px 170px;
-    }
-
-    .intro h1 {
-        font-size: 30px;
-        line-height: 1.3;
-    }
-
-    .intro p {
-        font-size: 16px;
-    }
-
-    .flowers-decoration {
-        height: 150px;
-    }
-
-    .lily-decoration {
-        width: 100%;
-    }
-
-    .lotus-decoration {
-        width: 90%;
-        bottom: -25px;
-    }
-
-    .music-button {
-        font-size: 14px;
-        padding: 9px 18px;
-    }
-
-    /* BUQUÊ */
-    .bouquet-section {
-        padding: 45px 10px;
-        gap: 14px;
-    }
-
-    .bouquet-section h2 {
-        font-size: 25px;
-        line-height: 1.4;
-    }
-
-    .bouquet-section p {
-        font-size: 16px;
-    }
-
-    .bouquet {
-        width: 100%;
-        max-width: 430px;
-        height: 390px;
-        margin: 20px auto;
-    }
-
-    .flower {
-        transform:
-            translateX(-50%)
-            rotate(var(--angle))
-            scale(.82);
-        transform-origin: bottom center;
-    }
-
-    .bouquet-ribbon {
-        transform: translateX(-50%) scale(.85);
-    }
-
-    .message-card {
-        max-width: 350px;
-        padding: 40px 22px;
-    }
-
-    .message-card p {
-        font-size: 19px;
-        line-height: 1.5;
-    }
-
-    /* LIVRO */
-    .book-section {
-        padding: 45px 8px;
-    }
-
-    .book-section h2 {
-        font-size: 26px;
-    }
-
-    .book {
-        height: 480px;
-        margin: 25px auto;
-    }
-
-    .book.is-open {
-        width: 94vw;
-    }
-
-    /* SURPRESA FINAL */
-    .final-section {
-        padding: 25px 10px;
-    }
-
-    .final-card {
-        width: 100%;
-        min-height: 500px;
-        padding: 65px 20px 55px;
-        border-radius: 15px;
-    }
-
-    .final-card h2 {
-        font-size: 24px;
-        margin-bottom: 25px;
-    }
-
-    .final-card p {
-        font-size: 14px;
-        line-height: 1.8;
-        text-align: center;
-    }
-
-    .stars {
-        width: 65px;
-    }
-
-    .cat {
-        width: 75px;
-    }
-
-    .cat-bottom {
-        width: 90px;
-        margin-top: 25px;
-    }
-
+.music-button {
+    border: 2px solid #ff8fab;
+    border-radius: 25px;
+    padding: 10px 22px;
+    background-color: #ffe4ec;
+    color: #d6336c;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
 }
 
-/* =================================
-   CELULARES MUITO PEQUENOS
-================================= */
-
-@media (max-width: 380px) {
-
-    .intro h1 {
-        font-size: 26px;
-    }
-
-    .intro-content {
-        padding-left: 12px;
-        padding-right: 12px;
-    }
-
-    .bouquet {
-        transform: scale(.92);
-        transform-origin: top center;
-        margin-bottom: -10px;
-    }
-
-    .book.is-open {
-        width: 96vw;
-    }
-
-    .book-page,
-    .page-face {
-        padding-left: 6px;
-        padding-right: 6px;
-    }
-
-    .book-page p,
-    .page-face p {
-        font-size: 10px;
-    }
-
-    .book-navigation button {
-        font-size: 9px;
-        padding: 6px 4px;
-    }
-
-    .final-card {
-        padding-left: 14px;
-        padding-right: 14px;
-    }
-
+/* Efeito ao passar o mouse */
+.music-button:hover {
+    background-color: #ffb6c9;
+    border-color: #ff4d79;
+    transform: scale(1.05);
 }
-
-/* =================================
-   ACESSIBILIDADE
-================================= */
-
-@media (prefers-reduced-motion: reduce) {
-
-    *,
-    *::before,
-    *::after {
-        scroll-behavior: auto !important;
-        animation-duration: .01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: .01ms !important;
-    }
-
-}
-
 
 
